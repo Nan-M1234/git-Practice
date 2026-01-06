@@ -1,0 +1,2 @@
+Git tracks changes, not files themselves.
+Commits are snapshots of project state.
